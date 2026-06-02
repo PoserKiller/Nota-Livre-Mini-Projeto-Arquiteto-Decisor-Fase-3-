@@ -1,15 +1,15 @@
 Mini Projeto Arquiteto Decisor - Fase 4: Cloud & Microsserviços
-📋 Visão Executiva
+Visão Executiva
 O Arquiteto Decisor é um sistema de suporte à decisão que evoluiu da implementação monolítica (Fase 3) para uma arquitetura de microsserviços distribuída em ambiente cloud. O projeto aplica padrões de resiliência, escalabilidade horizontal e comunicação assíncrona para garantir disponibilidade, performance e manutenibilidade em escala.
 
 Estado Atual (Fase 4)
-✅ Migrando de monólito para microsserviços
-✅ Implementando resiliência com padrões distribuídos
-✅ Infraestrutura cloud-native com escalabilidade automática
-✅ Comunicação assíncrona e síncrona orquestrada
-🏗️ Arquitetura de Containers (Diagrama C4)
+ Migrando de monólito para microsserviços
+ Implementando resiliência com padrões distribuídos
+Infraestrutura cloud-native com escalabilidade automática
+ Comunicação assíncrona e síncrona orquestrada
+ Arquitetura de Containers (Diagrama C4)
 graph TB
-    User["👤 Usuário Final"]
+    User[" Usuário Final"]
     
     subgraph Cloud["☁️ Cloud Environment"]
         subgraph Gateway["API Gateway Layer"]
@@ -62,7 +62,7 @@ graph TB
     DecisionSvc -.->|Telemetria| Observability
     DataSvc -.->|Telemetria| Observability
     NotifSvc -.->|Telemetria| Observability
-📚 Documentação Arquitetural
+Documentação Arquitetural
 Architecture Decision Records (ADRs)
 Cada decisão arquitetural está documentada e justificada:
 
@@ -85,7 +85,7 @@ Software Architecture Document (SAD)
 O documento completo de arquitetura de software da Fase 4 está em:
 
 SAD Fase 4 - Especificação arquitetural completa, padrões de design, componentes e integrações.
-🚀 Como Executar o Projeto Localmente
+ Como Executar o Projeto Localmente
 Pré-requisitos
 Docker & Docker Compose
 Node.js 18+
@@ -138,17 +138,17 @@ Banco Dados	PostgreSQL + MongoDB	Relacional (transações) + NoSQL (flexibilidad
 Cache	Redis	Sub-millisecond latency, clustering automático
 Observabilidade	Prometheus + Grafana + Jaeger	Stack open-source padrão, rastreamento distribuído
 Orquestração	Kubernetes / Docker Compose	Escalabilidade automática, auto-healing, orchestration
-🏅 Gold Plating
+ Gold Plating
 Artefatos extras que demonstram excelência técnica:
 
 Veja a pasta gold-plating/ para automações, dashboards Grafana customizados e diagramas adicionais.
-📖 Leitura Recomendada
+ Leitura Recomendada
 Newman, S. (2015). Building Microservices
 Richardson, C. (2018). Microservices Patterns
 Newman, S. (2019). Release It! Design and Deploy Production-Ready Software
 Humble, J. & Farley, D. (2010). Continuous Delivery
-👥 Equipe
+ Equipe
 Arquitetura: Desenvolvido como parte da Fase 4 do Mini Projeto "Arquiteto Decisor"
 Ciclo: 3ª Avaliação (Nota Livre)
-📝 Licença
+ Licença
 Este projeto é fornecido para fins educacionais.
